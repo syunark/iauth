@@ -67,7 +67,7 @@ constexpr const char* kProfileFilename = "adi.pb";
 constexpr int kIdentitySchemaVersion = 2;
 
 constexpr const char* kClientInfoGsa =
-    "<MacBookPro13,3> <Mac OS X;26.6;25F84> <com.apple.AuthKit/1 (com.apple.akd/1.0)>";
+    "<Mac14,2> <Mac OS X;27.3.1;26C91> <com.apple.AuthKit/1 (com.apple.akd/1.0)>";
 constexpr const char* kProvUserAgent =
     "akd/1.0 CFNetwork/811.5.4 Darwin/16.7.0";
 constexpr const char* kStoreProvUserAgent =
